@@ -1,0 +1,35 @@
+com.example.userquestionnaire.app-constraintlayout-2.2.0-0 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/0aa2022679d56452226c8cdea09a2bcd/transformed/constraintlayout-2.2.0/res
+com.example.userquestionnaire.app-core-1.15.0-1 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/0c8635a6eb77076c5a9e4fec673c0874/transformed/core-1.15.0/res
+com.example.userquestionnaire.app-savedstate-1.2.1-2 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/1a9734fdb58966053160d202924100d3/transformed/savedstate-1.2.1/res
+com.example.userquestionnaire.app-emoji2-views-helper-1.3.0-3 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/2ce8e4f417097c0d2c4d6bcc52e3ed24/transformed/emoji2-views-helper-1.3.0/res
+com.example.userquestionnaire.app-activity-1.8.0-4 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/5596277df55ea30a0115d896c30af38d/transformed/activity-1.8.0/res
+com.example.userquestionnaire.app-annotation-experimental-1.4.1-5 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/6676f1c901b5dd52db28bb804a806b4c/transformed/annotation-experimental-1.4.1/res
+com.example.userquestionnaire.app-transition-1.5.0-6 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/6854f38eed694a1d5f4fb77fd21c14ed/transformed/transition-1.5.0/res
+com.example.userquestionnaire.app-drawerlayout-1.1.1-7 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/80dc928cc986af2ca79deae92170d3cd/transformed/drawerlayout-1.1.1/res
+com.example.userquestionnaire.app-coordinatorlayout-1.1.0-8 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/821315f05dd62078f2a997e0eff56c18/transformed/coordinatorlayout-1.1.0/res
+com.example.userquestionnaire.app-viewpager2-1.0.0-9 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/87db0acbd77fb85d9a35f98b8f908cd7/transformed/viewpager2-1.0.0/res
+com.example.userquestionnaire.app-emoji2-1.3.0-10 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/8c05bb99828332b5cd5c7241795b81d3/transformed/emoji2-1.3.0/res
+com.example.userquestionnaire.app-lifecycle-livedata-core-2.6.2-11 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/8eeba47a339e652173c9f9b0344436bb/transformed/lifecycle-livedata-core-2.6.2/res
+com.example.userquestionnaire.app-fragment-1.5.4-12 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/97be2d1cfdd21870972ad060bfcccd67/transformed/fragment-1.5.4/res
+com.example.userquestionnaire.app-material-1.12.0-13 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/9f27600542d25ae64f6576f1150daebf/transformed/material-1.12.0/res
+com.example.userquestionnaire.app-profileinstaller-1.4.0-14 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/a4ffa8b713c79a04d17446d78a4beb0c/transformed/profileinstaller-1.4.0/res
+com.example.userquestionnaire.app-core-ktx-1.15.0-15 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/b1d3e5325be3ae564dac42eb98454458/transformed/core-ktx-1.15.0/res
+com.example.userquestionnaire.app-startup-runtime-1.1.1-16 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/b6e7fa4e2c0490f4250a46663b082b07/transformed/startup-runtime-1.1.1/res
+com.example.userquestionnaire.app-recyclerview-1.1.0-17 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/b83a7e1ad2cc3765df040d7746993e8f/transformed/recyclerview-1.1.0/res
+com.example.userquestionnaire.app-core-runtime-2.2.0-18 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/bad1ebd6d160387a551db8855058dbbc/transformed/core-runtime-2.2.0/res
+com.example.userquestionnaire.app-cardview-1.0.0-19 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/baffb1e7c6325f916e0a307b6fde3459/transformed/cardview-1.0.0/res
+com.example.userquestionnaire.app-lifecycle-livedata-2.6.2-20 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/bdfa0a23db4b5197e117f9207934f579/transformed/lifecycle-livedata-2.6.2/res
+com.example.userquestionnaire.app-lifecycle-viewmodel-savedstate-2.6.2-21 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/d2cfc2dbfc31a80a700438bf6162ca45/transformed/lifecycle-viewmodel-savedstate-2.6.2/res
+com.example.userquestionnaire.app-appcompat-resources-1.7.0-22 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/d3fe87528acbc3b2ab23374ccdacd53c/transformed/appcompat-resources-1.7.0/res
+com.example.userquestionnaire.app-tracing-1.2.0-23 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/d602d60e8054d510e16b311f34ccd1cc/transformed/tracing-1.2.0/res
+com.example.userquestionnaire.app-lifecycle-process-2.6.2-24 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/de9b762c8ed3583549eff75a9efbbcab/transformed/lifecycle-process-2.6.2/res
+com.example.userquestionnaire.app-lifecycle-runtime-2.6.2-25 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/e634d39044b52a4b7642b45e9de6ff78/transformed/lifecycle-runtime-2.6.2/res
+com.example.userquestionnaire.app-appcompat-1.7.0-26 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/ef9a1cce75de41ea594768ed6350ee4a/transformed/appcompat-1.7.0/res
+com.example.userquestionnaire.app-lifecycle-viewmodel-2.6.2-27 /home/KHPK.RU/student/.gradle/caches/9.3.0/transforms/f319c85ae667db86d9c4f1817fce1f66/transformed/lifecycle-viewmodel-2.6.2/res
+com.example.userquestionnaire.app-pngs-28 /home/KHPK.RU/student/Рабочий стол/5/anketa_polzovatelya/app/build/generated/res/pngs/debug
+com.example.userquestionnaire.app-resValues-29 /home/KHPK.RU/student/Рабочий стол/5/anketa_polzovatelya/app/build/generated/res/resValues/debug
+com.example.userquestionnaire.app-packageDebugResources-30 /home/KHPK.RU/student/Рабочий стол/5/anketa_polzovatelya/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.userquestionnaire.app-packageDebugResources-31 /home/KHPK.RU/student/Рабочий стол/5/anketa_polzovatelya/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.userquestionnaire.app-debug-32 /home/KHPK.RU/student/Рабочий стол/5/anketa_polzovatelya/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.userquestionnaire.app-debug-33 /home/KHPK.RU/student/Рабочий стол/5/anketa_polzovatelya/app/src/debug/res
+com.example.userquestionnaire.app-main-34 /home/KHPK.RU/student/Рабочий стол/5/anketa_polzovatelya/app/src/main/res

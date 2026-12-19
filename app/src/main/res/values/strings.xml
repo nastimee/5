@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Анкета пользователя</string>
+    <string name="title">Анкета пользователя</string>
+    <string name="fio_hint">Введите ваше ФИО</string>
+    <string name="gender_label">Пол</string>
+    <string name="gender_male">Мужской</string>
+    <string name="gender_female">Женский</string>
+    <string name="gender_not_specified">Не указывать</string>
+    <string name="education_label">Образование</string>
+    <string name="education_hint">Выберите образование</string>
+    <string name="hobbies_label">Увлечения</string>
+    <string name="hobby_sport">Спорт</string>
+    <string name="hobby_reading">Чтение</string>
+    <string name="hobby_programming">Программирование</string>
+    <string name="hobby_music">Музыка</string>
+    <string name="age_label">Возраст (от 16 до 100 лет)</string>
+    <string name="submit">Отправить</string>
+    <string name="result_title">Результат:</string>
+    <string name="result_fio">Пользователь: %1$s</string>
+    <string name="result_gender">Пол: %1$s</string>
+    <string name="result_education">Образование: %1$s</string>
+    <string name="result_hobbies">Увлечения: %1$s</string>
+    <string name="result_age">Возраст: %1$d</string>
+    <string name="not_selected">Не выбран</string>
+    <string name="none">Нет</string>
+    <string-array name="education_levels">
+        <item>Среднее</item>
+        <item>Среднее специальное</item>
+        <item>Высшее</item>
+    </string-array>
+</resources>
